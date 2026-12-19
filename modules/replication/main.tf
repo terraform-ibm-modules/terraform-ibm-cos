@@ -28,7 +28,7 @@ locals {
 
 module "s2s_auth" {
   source  = "terraform-ibm-modules/s2s-auth/ibm"
-  version = "2.3.17"
+  version = "2.3.18"
 
   enable_cbr = false
 
